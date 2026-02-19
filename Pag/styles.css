@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef2f7;
+}
+
+.contenedor{
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+    display: flex;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.izquierda{
+    width: 35%;
+    background: #f5f7fa;
+    padding: 25px;
+}
+
+
+.derecha{
+    width: 65%;
+    padding: 30px;
+}
+
+.foto{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.foto img{
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.nombre{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.nombre h1{
+    margin: 0;
+    color: #2c3e50;
+}
+
+.nombre p{
+    margin: 5px 0 0;
+    color: #7f8c8d;
+}
+
+.bloque{
+    margin-bottom: 20px;
+}
+
+h3{
+    border-bottom: 2px solid #dcdde1;
+    padding-bottom: 5px;
+    color: #34495e;
+}
+
+ul{
+    padding-left: 18px;
+}
+
+@media (max-width: 900px){
+
+    
+.contenedor{
+        width: 95%;
+    }
+
+    .izquierda{
+        width: 40%;
+        padding: 15px;
+    }
+
+    .derecha{
+        width: 60%;
+        padding: 20px;
+    }
+
+    .nombre h1{
+        font-size: 20px;
+    }
+
+    p, li{
+        font-size: 14px;
+    }
+}
